@@ -895,6 +895,7 @@
             "description": "Search for any ingredient or meal, show Vegatarian or Gluten Free options only, and shortlist your favourite dishes.",
             "buttonText": "Menu",
             "link": "/ThreeReasons/hybridMenu_Searchable",
+            "primary": true,
             "show": true
           },
           {
@@ -1004,11 +1005,11 @@
           {
             "icon": "📶",
             "title": "Free Guest Wi-Fi",
-            "description": "Network: ThreeReasons\nPass: WeDontHaveWifi",
-            "buttonText": "Tap to Connect",
-            "link": "WIFI:S:ThreeReasons;T:WPA;P:WeDontHaveWifi;;",
+            "description": "Network: thethreereasons\nPass: sorryitsnotworking",
+            "buttonText": "Copy Password",
+            "link": "#copy-wifi",
             "primary": true,
-            "show": false
+            "show": true
           },
           {
             "icon": "🌐",
