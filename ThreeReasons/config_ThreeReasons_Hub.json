@@ -1005,7 +1005,7 @@
           {
             "icon": "📶",
             "title": "Free Guest Wi-Fi",
-            "description": "Network: thethreereasons\nPass: sorryitsnotworking",
+            "description": "Network: thethreereasons\nPassword: sorryitsnotworking",
             "buttonText": "Copy Password",
             "link": "#copy-wifi",
             "primary": true,
