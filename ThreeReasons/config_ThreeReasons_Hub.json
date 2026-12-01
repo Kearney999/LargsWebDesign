@@ -835,7 +835,7 @@
     "tier": 2,
     "telephone": "01475 672330",
     "website": "https://www.thethreereasons.co.uk",
-    "orderUrl": "https://order.example.com",
+    "orderUrl": "",
     "openingHours": [
       "Mon–Sat: 12:00 – 19:00",
       "Sun: 12:30 – 19:00"
