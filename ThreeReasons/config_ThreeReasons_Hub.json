@@ -837,7 +837,7 @@
     "website": "https://www.thethreereasons.co.uk",
     "orderUrl": "https://order.example.com",
     "openingHours": [
-      "Mon–Sat: 11:00 – 19:00",
+      "Mon–Sat: 12:00 – 19:00",
       "Sun: 12:30 – 19:00"
     ],
     "GeneralNotes": [
@@ -859,8 +859,8 @@
   "googleViewReviewsUrl": "https://search.google.com/local/reviews?placeid=",
   "tripAdvisorUrl": "https://www.tripadvisor.co.uk/UserReviewEdit-g551771-d7236393-The_Three_Reasons-Largs_North_Ayrshire_Ayrshire_Scotland.html",
   "CustomerHub": {
-    "title": "👋 Welcome to The Three Reasons Customer Hub",
-    "subtitle": "We have a traditional online menu, and a searchable, favourite tagging menu we hope you like. We'd really appreciate leaving a review if you have a google or TripAdvisor account. If you have already done so, thank you so much, it really make a difference. P.S. We love photos!😍",
+    "title": "👋 Welcome to The Three Reasons Customer App",
+    "subtitle": "- Search, favourite tag or filter our replica online menu. \n- Help someone with an iPhone auto-connect showing our Wifi QR code. \n- We'd really appreciate leaving a review. \n- Thank you so much if you have, it really makes a difference. \n- P.S. We love photos!😍",
     "categories": [
       {
         "name": "Dining & Orders",
@@ -892,7 +892,7 @@
           {
             "icon": "🔎",
             "title": "Menu",
-            "description": "Search for any ingredient or meal, show Vegatarian or Gluten Free options only, and shortlist your favourite dishes.",
+            "description": "Search for any ingredient or meal, show Vegetarian or Gluten Free options only, and shortlist your favourite dishes.",
             "buttonText": "Menu",
             "link": "/ThreeReasons/hybridMenu_Searchable",
             "primary": true,
@@ -907,7 +907,7 @@
           {
             "icon": "🕒",
             "title": "Opening Hours",
-            "description": "Food Hours - Mon-Sat 11:00-19:00, Sun 12:30-19:00. \nBar Hours - Mon-Sat 11:00-midnight, Sun 12:30-22:30.",
+            "description": "Food Hours - 12:00(Sun 12:30)-19:00. \nBar Hours - Mon-Sat 11:00-00:00, Sun 12:30-22:30.",
             "buttonText": "",
             "link": "",
             "show": true
@@ -927,6 +927,71 @@
             "buttonText": "Explore Pairings",
             "link": "/hub/wine-guide",
             "show": false
+          }
+        ]
+      },
+      
+      {
+        "name": "Connect",
+        "items": [
+          {
+            "icon": "📶",
+            "title": "Free Wi-Fi - once done, never lost",
+            "description": "Network: thethreereasons\nPassword: sorryitsnotworking\nCopy password → Settings → Wi-Fi (or Connections → Wi-Fi) → then paste",
+            "buttonText": "Copy Password",
+            "link": "#copy-wifi",
+            "primary": true,
+            "show": true
+          },
+          {
+            "icon": "📱",
+            "title": "Wi-Fi QR Code",
+            "description": "Show this to someone with an iPhone to auto-connect to our Wi-Fi",
+            "buttonText": "Show QR",
+            "link": "#wifi-qr-modal",
+            "primary": false,
+            "show": true
+          }
+          ,
+          {
+            "icon": "🌐",
+            "title": "Our Website",
+            "description": "Check out our website for more information, menus, and services.",
+            "buttonText": "Visit Website",
+            "link": "www.thethreereasons.co.uk",
+            "show": false
+          },
+          {
+            "icon": "",
+            "title": "Menu Manager",
+            "description": "The administration page for the manager of the business",
+            "buttonText": "Update Backend",
+            "link": "/ThreeReasons/admin",
+            "show": false
+          },
+          {
+            "icon": "👥",
+            "title": "Our Facebook",
+            "description": "Join our facebook group for updates, events, and community discussions.",
+            "buttonText": "Visit Facebook",
+            "link": "https://www.facebook.com/TheThreeReasonsLargs/",
+            "show": true
+          },
+          {
+            "icon": "📌",
+            "title": "Add App Page to Home Screen",
+            "description": "Save this App Page to your phone for 1-tap access. Anytime, Anyplace, Anywhere.",
+            "buttonText": "Add to Home Screen",
+            "link": "www.addtohomescreen.com",
+            "show": false
+          },
+          {
+            "icon": "📣",
+            "title": "Bands, Events, Promotions & General Comms",
+            "description": "Check out all communications at The Three Reasons.",
+            "buttonText": "News & Events",
+            "link": "https://www.facebook.com/events",
+            "show": true
           }
         ]
       },
@@ -999,60 +1064,7 @@
           }
         ]
       },
-      {
-        "name": "Connect",
-        "items": [
-          {
-            "icon": "📶",
-            "title": "Free Guest Wi-Fi",
-            "description": "Network: thethreereasons\nPassword: sorryitsnotworking",
-            "buttonText": "Copy Password",
-            "link": "#copy-wifi",
-            "primary": true,
-            "show": true
-          },
-          {
-            "icon": "🌐",
-            "title": "Our Website",
-            "description": "Check out our website for more information, menus, and services.",
-            "buttonText": "Visit Website",
-            "link": "www.thethreereasons.co.uk",
-            "show": false
-          },
-          {
-            "icon": "",
-            "title": "Menu Manager",
-            "description": "The administration page for the manager of the business",
-            "buttonText": "Update Backend",
-            "link": "/ThreeReasons/admin",
-            "show": false
-          },
-          {
-            "icon": "👥",
-            "title": "Our Facebook",
-            "description": "Join our facebook group for updates, events, and community discussions.",
-            "buttonText": "Visit Facebook",
-            "link": "https://www.facebook.com/TheThreeReasonsLargs/",
-            "show": true
-          },
-          {
-            "icon": "📌",
-            "title": "Add App Page to Home Screen",
-            "description": "Save this App Page to your phone for 1-tap access. Anytime, Anyplace, Anywhere.",
-            "buttonText": "Add to Home Screen",
-            "link": "www.addtohomescreen.com",
-            "show": false
-          },
-          {
-            "icon": "📣",
-            "title": "Bands, Events, Promotions & General Comms",
-            "description": "Check out all communications at The Three Reasons.",
-            "buttonText": "News & Events",
-            "link": "https://www.facebook.com/events",
-            "show": true
-          }
-        ]
-      },
+
       {
         "name": "We hope you find helpful",
         "items": [
