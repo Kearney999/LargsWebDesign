@@ -29,6 +29,14 @@
 <priority>0.8</priority>
 </url>
 
+<!--  Case Studies  -->
+<url>
+<loc>https://www.largswebdesign.co.uk/casestudies.html</loc>
+<lastmod>2026-12-30</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+
 <!--  Contact / Find Us Page  -->
 <url>
 <loc>https://www.largswebdesign.co.uk/contact.html</loc>
